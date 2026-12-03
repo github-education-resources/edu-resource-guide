@@ -493,7 +493,7 @@ Because Enterprise Managed Users are not available through the Campus Program, s
 ## Individual Product Entitlement Limitations
 
 > [!WARNING]
-> The Campus Program enterprise plan does **not** include automatic access to individual access to GitHub Copilot, GitHub Actions, or GitHub Codespaces.
+> The Campus Program enterprise plan does **not** include automatic access to individual-level GitHub Copilot, GitHub Actions, or GitHub Codespaces.
 
 The Campus Program provides the school with access to a free, self-served enterprise plan, but individual user access to separately metered or licensed products must be planned separately.
 
